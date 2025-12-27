@@ -1,0 +1,15 @@
+{
+  "_comment": "结构集合 - 控制村庄的生成频率和分布",
+  "structures": [
+    {
+      "structure": "tatarose_structures_mod:village_example",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 34,
+    "separation": 8,
+    "salt": 165745296
+  }
+}

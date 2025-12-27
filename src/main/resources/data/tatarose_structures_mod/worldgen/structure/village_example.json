@@ -1,0 +1,16 @@
+{
+  "_comment": "拼图结构定义 - 示例村庄",
+  "type": "minecraft:jigsaw",
+  "biomes": "#tatarose_structures_mod:has_structure/village_example",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "tatarose_structures_mod:village_example/start_pool",
+  "size": 4,
+  "start_height": {
+    "absolute": 0
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "max_distance_from_center": 80,
+  "use_expansion_hack": false
+}

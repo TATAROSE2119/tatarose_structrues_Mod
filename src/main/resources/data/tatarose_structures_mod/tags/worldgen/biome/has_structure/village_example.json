@@ -1,0 +1,13 @@
+{
+  "_comment": "定义村庄可以生成的生物群系",
+  "values": [
+    "minecraft:plains",
+    "minecraft:meadow",
+    "minecraft:sunflower_plains",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:savanna",
+    "minecraft:snowy_plains",
+    "minecraft:taiga"
+  ]
+}
